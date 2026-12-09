@@ -11,18 +11,6 @@
   "resumen": "Técnico/a de captación de fondos ¿Tienes experiencia en desarrollo de negocio, gestión comercial o fundraising y te motiva generar alianzas que contribuyan a […] Barcelona 31/12/2026 Asociación Española Contra el Cáncer",
   "vista": "2026-11-18T13:26:10.660661+00:00"
  },
- "ae79942de9f2": {
-  "id": "ae79942de9f2",
-  "fuente": "AEFundraising",
-  "titulo": "Responsable de captación de fondos para eventos",
-  "url": "https://www.aefundraising.org/empleo/responsable-de-captacion-de-fondos-para-eventos/",
-  "entidad": "",
-  "lugar": "",
-  "publicada": null,
-  "cierre": null,
-  "resumen": "Responsable de captación de fondos para eventos ¿Te apasiona el impacto social y tienes experiencia liderando eventos, campañas y estrategias de fundraising? Esta puede ser […] Barcelona 31/12/2026 Asociación Española Contra el Cáncer",
-  "vista": "2026-11-18T13:26:10.660661+00:00"
- },
  "fddf79568905": {
   "id": "fddf79568905",
   "fuente": "Impactpool",
@@ -263,28 +251,76 @@
   "resumen": "TÉCNICO/A EMPLEO (Proyecto Integral de Empleo, Orientación, Formación e Inserción laboral en colaboración con Lanbide-Servicio Vasco de Empleo) 4 de diciembre, 2026",
   "vista": "2026-12-05T15:35:09.919688+00:00"
  },
- "25013598f364": {
-  "id": "25013598f364",
-  "fuente": "PCDN",
-  "titulo": "Program Manager, Learning Management Systems (LMS) Reddit On-site Chicago, IL; Los Angeles, CA; New York City, NY; San Francisco, CA 19 hours",
-  "url": "https://jobs.pcdn.global/jobs/program-manager-learning-management-systems-lms-43d1a0b5",
-  "entidad": "",
-  "lugar": "",
-  "publicada": null,
-  "cierre": null,
-  "resumen": "",
-  "vista": "2026-12-08T18:19:50.392703+00:00"
+ "d55e9a153456": {
+  "id": "d55e9a153456",
+  "fuente": "FIIAPP",
+  "titulo": "Técnico/a Especialista de Proyecto desplazado/a en Dakar (Senegal)",
+  "url": "https://www.fiap.gob.es/wp-content/uploads/2026/12/TdRs-REF-744-Tec-Especialista-proyecto-despl-MA-Senegal.pdf",
+  "entidad": "FIIAPP",
+  "lugar": "Madrid",
+  "publicada": "2026-12-09T23:59:00+00:00",
+  "cierre": "2026-12-28T23:59:00+00:00",
+  "resumen": "OE/13860/2026 (REF. 744)",
+  "vista": "2026-12-09T20:53:44.689184+00:00"
  },
- "419961e92087": {
-  "id": "419961e92087",
+ "c79413fe51d0": {
+  "id": "c79413fe51d0",
+  "fuente": "FIIAPP",
+  "titulo": "Director/a de Proyecto desplazado/a en Dakar (Senegal)",
+  "url": "https://www.fiap.gob.es/wp-content/uploads/2026/12/TdRs-REF-743-Dir.-Proyecto-despl-MA-Senegal.pdf",
+  "entidad": "FIIAPP",
+  "lugar": "Madrid",
+  "publicada": "2026-12-09T23:59:00+00:00",
+  "cierre": "2026-12-28T23:59:00+00:00",
+  "resumen": "OE/13850/2026 (REF. 743)",
+  "vista": "2026-12-09T20:53:44.689184+00:00"
+ },
+ "e0a12d97b456": {
+  "id": "e0a12d97b456",
+  "fuente": "AEFundraising",
+  "titulo": "Fundraising / Captación de fondos I+D",
+  "url": "https://www.aefundraising.org/empleo/fundraising-captacion-de-fondos-id/",
+  "entidad": "",
+  "lugar": "",
+  "publicada": null,
+  "cierre": null,
+  "resumen": "Fundraising / Captación de fondos I+D Buscamos incorporar un/a profesional de fundraising para la captación de fondos de I+D y recursos, generando nuevas alianzas […] Madrid 31/12/2026 n'UNDO",
+  "vista": "2026-12-09T20:53:44.689184+00:00"
+ },
+ "b6a161b28921": {
+  "id": "b6a161b28921",
   "fuente": "PCDN",
-  "titulo": "Fundraising Manager - Marine Conservation Programs Global Fishing Watch On-site United States; United Kingdom; France; Ireland; Italy; Spain 20 hours",
-  "url": "https://jobs.pcdn.global/jobs/fundraising-manager-marine-conservation-programs-57b5cb40",
+  "titulo": "Business Development & Fundraising Manager ALX Africa On-site Accra, Ghana 1 day",
+  "url": "https://jobs.pcdn.global/jobs/business-development-fundraising-manager-60736bea",
   "entidad": "",
   "lugar": "",
   "publicada": null,
   "cierre": null,
   "resumen": "",
-  "vista": "2026-12-08T18:19:50.392703+00:00"
+  "vista": "2026-12-09T20:53:44.689184+00:00"
+ },
+ "3302c70b903f": {
+  "id": "3302c70b903f",
+  "fuente": "Provivienda",
+  "titulo": "Técnico/a de Proyectos (Europeos) - Madrid. Ref.: TCPROY PROYUE MD Madrid Híbrido",
+  "url": "https://empleo.provivienda.org/jobs/tecnico-a-de-proyectos-europeos-madrid-ref-tcproy-proyue-md",
+  "entidad": "Provivienda",
+  "lugar": "",
+  "publicada": null,
+  "cierre": null,
+  "resumen": "",
+  "vista": "2026-12-09T20:53:44.689184+00:00"
+ },
+ "4fa41ecd33de": {
+  "id": "4fa41ecd33de",
+  "fuente": "Cruz Roja",
+  "titulo": "Técnico/a Captación de Fondos Collado Villalba y Sierra Oeste",
+  "url": "https://cruzroja.epreselec.com/Ofertas/Ofertas.aspx#tecnico-captacion-de-fondos-collado-villalba-y-sierra-oeste-9-de-diciembre-2026",
+  "entidad": "Cruz Roja Española",
+  "lugar": "",
+  "publicada": null,
+  "cierre": null,
+  "resumen": "Técnico/a Captación de Fondos Collado Villalba y Sierra Oeste 9 de diciembre, 2026",
+  "vista": "2026-12-09T20:53:44.689184+00:00"
  }
 }
