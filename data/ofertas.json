@@ -83,18 +83,6 @@
   "resumen": "",
   "vista": "2026-11-25T17:10:54.300663+00:00"
  },
- "d3b52b24a253": {
-  "id": "d3b52b24a253",
-  "fuente": "UAM Oficina Solidaria",
-  "titulo": "Entreculturas - Técnica/o Proyectos de Cooperación Expatriada en Paraguay",
-  "url": "https://www.uam.es/uam/oficinasolidaria/empleo-tercer-sector/entreculturas",
-  "entidad": "",
-  "lugar": "",
-  "publicada": null,
-  "cierre": null,
-  "resumen": "Actualidad Entreculturas - Técnica/o Proyectos de Cooperación Expatriada en Paraguay Entreculturas - Técnica/o Proyectos de Cooperación Expatriada en Paraguay",
-  "vista": "2026-11-27T16:38:03.467196+00:00"
- },
  "b64483360ec7": {
   "id": "b64483360ec7",
   "fuente": "Cruz Roja",
@@ -191,18 +179,6 @@
   "resumen": "Responsable de captación de fondos para eventos ¿Te apasiona el impacto social y tienes experiencia liderando eventos, campañas y estrategias de fundraising? Esta puede ser […] Barcelona 31/12/2026 Asociación Española Contra el Cáncer",
   "vista": "2026-12-15T01:35:21.924624+00:00"
  },
- "1af994f47dcd": {
-  "id": "1af994f47dcd",
-  "fuente": "PCDN",
-  "titulo": "Technical Programme Manager - Agentic AI Risk Modelling AI Security Institute On-site London, UK 1 day",
-  "url": "https://jobs.pcdn.global/jobs/technical-programme-manager-agentic-ai-risk-modelling-69b36a1d",
-  "entidad": "",
-  "lugar": "",
-  "publicada": null,
-  "cierre": null,
-  "resumen": "",
-  "vista": "2026-12-16T02:18:04.934157+00:00"
- },
  "ea0dce5cd690": {
   "id": "ea0dce5cd690",
   "fuente": "OEI",
@@ -214,5 +190,53 @@
   "cierre": null,
   "resumen": "I. IDENTIFICACIÓN: CÓDIGO: PN 02 2026 DIRECCIÓN: Dirección Oficina de Panamá ÁREA / DEPARTAMENTO: Programas y Proyectos DEPENDENCIA (PUESTO): Director/a de Oficina Panamá / Direcciones Generales de Educación, Educación Superior y Cultura. II. MISIÓN DEL PUESTO: Dirigir, coordinar y gestionar el Área de Proyectos de la Oficina, asegurando la planificación, formulación, ejecución y cierre de los pro…",
   "vista": "2026-12-16T02:18:04.934157+00:00"
+ },
+ "127b65b0a0ad": {
+  "id": "127b65b0a0ad",
+  "fuente": "AEFundraising",
+  "titulo": "Técnica/o captación de fondos y marketing digital",
+  "url": "https://www.aefundraising.org/empleo/captacion-fondos-y-marketing-digital/",
+  "entidad": "",
+  "lugar": "",
+  "publicada": null,
+  "cierre": null,
+  "resumen": "Técnica/o captación de fondos y marketing digital En la actualidad, en HOGAR Sí, abrimos un proceso de selección dirigido a cubrir un puesto de Técnico/a […] Madrid 04/01/2026 HOGAR SÍ",
+  "vista": "2026-12-16T17:12:04.120219+00:00"
+ },
+ "55cfa4a8b132": {
+  "id": "55cfa4a8b132",
+  "fuente": "PCDN",
+  "titulo": "Scaled Enablement Program Manager Anthropic On-site San Francisco, CA 20 hours",
+  "url": "https://jobs.pcdn.global/jobs/scaled-enablement-program-manager-0b1157ac",
+  "entidad": "",
+  "lugar": "",
+  "publicada": null,
+  "cierre": null,
+  "resumen": "",
+  "vista": "2026-12-16T17:12:04.120219+00:00"
+ },
+ "417f4ce760fe": {
+  "id": "417f4ce760fe",
+  "fuente": "PCDN",
+  "titulo": "Program Manager, Equity Programs Anthropic On-site San Francisco, CA; Seattle, WA 21 hours",
+  "url": "https://jobs.pcdn.global/jobs/program-manager-equity-programs-e8e80751",
+  "entidad": "",
+  "lugar": "",
+  "publicada": null,
+  "cierre": null,
+  "resumen": "",
+  "vista": "2026-12-16T17:12:04.120219+00:00"
+ },
+ "245ba7cdf301": {
+  "id": "245ba7cdf301",
+  "fuente": "PCDN",
+  "titulo": "Customer Program Manager, Campaigns Anthropic On-site San Francisco, CA | New York City, NY 22 hours",
+  "url": "https://jobs.pcdn.global/jobs/customer-program-manager-campaigns-90cbd609",
+  "entidad": "",
+  "lugar": "",
+  "publicada": null,
+  "cierre": null,
+  "resumen": "",
+  "vista": "2026-12-16T17:12:04.120219+00:00"
  }
 }
