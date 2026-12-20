@@ -23,18 +23,6 @@
   "resumen": "",
   "vista": "2026-11-18T13:26:10.660661+00:00"
  },
- "798f6e7fa71c": {
-  "id": "798f6e7fa71c",
-  "fuente": "La Coordinadora",
-  "titulo": "TdR Técnico proyectos sede_OCT 26",
-  "url": "https://coordinadoraongd.org/empleo/ofertas/tdr-tecnico-proyectos-sede_sep26/",
-  "entidad": "Fundación de Religiosos para la Salud",
-  "lugar": "",
-  "publicada": "2026-09-08T23:59:00+00:00",
-  "cierre": "2026-12-19T23:59:00+00:00",
-  "resumen": "España TdR Técnico proyectos sede_OCT 26 Publicada 08/09/2026 . Abierta hasta 19/12/2026 Convoca: Fundación de Religiosos para la Salud",
-  "vista": "2026-11-18T13:30:29.284445+00:00"
- },
  "b4aebee430a3": {
   "id": "b4aebee430a3",
   "fuente": "La Coordinadora",
@@ -242,20 +230,8 @@
  "754a6e8eefaf": {
   "id": "754a6e8eefaf",
   "fuente": "PCDN",
-  "titulo": "Director, Grants Management Siegel Family Endowment On-site New York, New York 16 hours",
+  "titulo": "Director, Grants Management Siegel Family Endowment On-site New York, New York 1 day",
   "url": "https://jobs.pcdn.global/jobs/director-grants-management-648e3726",
-  "entidad": "",
-  "lugar": "",
-  "publicada": null,
-  "cierre": null,
-  "resumen": "",
-  "vista": "2026-12-19T12:00:04.415647+00:00"
- },
- "69ba6463e24c": {
-  "id": "69ba6463e24c",
-  "fuente": "PCDN",
-  "titulo": "Technical Programme Manager - Engineering Programme AI Security Institute On-site London, UK 19 hours",
-  "url": "https://jobs.pcdn.global/jobs/technical-programme-manager-engineering-programme-b70f58ca",
   "entidad": "",
   "lugar": "",
   "publicada": null,
@@ -274,5 +250,29 @@
   "cierre": null,
   "resumen": "Técnico/a de empleo, Ciudad Real, Proyecto: Pobreza Laboral con Perspectiva Interseccional 18 de diciembre, 2026",
   "vista": "2026-12-19T12:00:04.415647+00:00"
+ },
+ "905f2a7dcbb6": {
+  "id": "905f2a7dcbb6",
+  "fuente": "PCDN",
+  "titulo": "Senior Digital Fundraising Assistant United Nations High Commissioner for Refugees Full-time Full-time On-site Hong Kong, China, China 2 days",
+  "url": "https://jobs.pcdn.global/jobs/senior-digital-fundraising-assistant-f23e1449",
+  "entidad": "",
+  "lugar": "",
+  "publicada": null,
+  "cierre": null,
+  "resumen": "",
+  "vista": "2026-12-20T12:10:36.398346+00:00"
+ },
+ "e7e31613e385": {
+  "id": "e7e31613e385",
+  "fuente": "PCDN",
+  "titulo": "Senior Program Officer, Nutrition Data Gates Foundation Full-time Full-time On-site Nairobi, Nairobi County, Kenya 2 days",
+  "url": "https://jobs.pcdn.global/jobs/senior-program-officer-nutrition-data-f6604c9f",
+  "entidad": "",
+  "lugar": "",
+  "publicada": null,
+  "cierre": null,
+  "resumen": "",
+  "vista": "2026-12-20T12:10:36.398346+00:00"
  }
 }
