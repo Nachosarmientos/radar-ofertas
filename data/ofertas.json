@@ -323,16 +323,76 @@
   "resumen": "España TÉCNICO/A PROYECTOS DE ACCIÓN HUMANITARIA, EMERGENCIAS Y DESARROLLO EN CATALUNYA Publicada 23/12/2026 . Abierta hasta 17/01/2027 Convoca: UNRWA",
   "vista": "2026-12-23T13:44:25.108665+00:00"
  },
- "0e8da50cd74b": {
-  "id": "0e8da50cd74b",
+ "1e29dbd5f9c3": {
+  "id": "1e29dbd5f9c3",
+  "fuente": "La Coordinadora",
+  "titulo": "Coordinación de proyecto AECID Níger",
+  "url": "https://coordinadoraongd.org/empleo/ofertas/coordinacion-de-proyecto-aecid-niger/",
+  "entidad": "Save the Children",
+  "lugar": "",
+  "publicada": "2026-12-28T23:59:00+00:00",
+  "cierre": "2027-01-18T23:59:00+00:00",
+  "resumen": "NIGER Coordinación de proyecto AECID Níger Publicada 28/12/2026 . Abierta hasta 18/01/2027 Convoca: Save the Children",
+  "vista": "2026-12-28T16:33:30.688805+00:00"
+ },
+ "8acdc41883bc": {
+  "id": "8acdc41883bc",
   "fuente": "PCDN",
-  "titulo": "Legal Program Manager, AI Model Development Anthropic On-site San Francisco, CA | New York City, NY 21 hours",
-  "url": "https://jobs.pcdn.global/jobs/legal-program-manager-ai-model-development-33dc5cf0",
+  "titulo": "Programme Officer Restless Development On-site Jinja, Uganda 4 days",
+  "url": "https://jobs.pcdn.global/jobs/programme-officer-1a503b0a",
   "entidad": "",
   "lugar": "",
   "publicada": null,
   "cierre": null,
   "resumen": "",
-  "vista": "2026-12-27T13:12:08.764585+00:00"
+  "vista": "2026-12-28T16:33:30.688805+00:00"
+ },
+ "29d5d5fd6d4e": {
+  "id": "29d5d5fd6d4e",
+  "fuente": "PCDN",
+  "titulo": "Fundraising Manager Current AI Org Full-time Full-time Remote friendly (Paris, Paris, France) Worldwide 5 days",
+  "url": "https://jobs.pcdn.global/jobs/fundraising-manager-730579a5",
+  "entidad": "",
+  "lugar": "",
+  "publicada": null,
+  "cierre": null,
+  "resumen": "",
+  "vista": "2026-12-28T16:33:30.688805+00:00"
+ },
+ "924876723929": {
+  "id": "924876723929",
+  "fuente": "PCDN",
+  "titulo": "Partnerships Program Manager Current AI Org Full-time Full-time Remote France 5 days",
+  "url": "https://jobs.pcdn.global/jobs/partnerships-program-manager-0fabf045",
+  "entidad": "",
+  "lugar": "",
+  "publicada": null,
+  "cierre": null,
+  "resumen": "",
+  "vista": "2026-12-28T16:33:30.688805+00:00"
+ },
+ "ae09ab59fa8a": {
+  "id": "ae09ab59fa8a",
+  "fuente": "PCDN",
+  "titulo": "Partnerships Program Manager Current AI Org Full-time Full-time Remote France 5 days",
+  "url": "https://jobs.pcdn.global/jobs/partnerships-program-manager-af6d0c80",
+  "entidad": "",
+  "lugar": "",
+  "publicada": null,
+  "cierre": null,
+  "resumen": "",
+  "vista": "2026-12-28T16:33:30.688805+00:00"
+ },
+ "06c30c6db09a": {
+  "id": "06c30c6db09a",
+  "fuente": "Provivienda",
+  "titulo": "Responsable de Proyecto (Madrid). Ref.: RP VRVV MD Madrid Híbrido",
+  "url": "https://empleo.provivienda.org/jobs/responsable-de-proyecto-madrid-ref-rp-vrvv-md-94767f24-7a6d-4bb9-8a8a-01cd49b60116",
+  "entidad": "Provivienda",
+  "lugar": "",
+  "publicada": null,
+  "cierre": null,
+  "resumen": "",
+  "vista": "2026-12-28T16:33:30.688805+00:00"
  }
 }
